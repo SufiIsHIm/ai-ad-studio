@@ -1,4 +1,6 @@
 import { Composition, Folder } from "remotion";
+import { NoirAd } from "./noir/NoirAd";
+import { DURATION, FPS } from "./noir/shots";
 import { StudioCheck } from "./StudioCheck";
 
 // Standard ad formats. Reuse these sizes for real ad compositions.
@@ -10,28 +12,39 @@ export const FORMATS = {
 
 export const RemotionRoot: React.FC = () => {
   return (
-    <Folder name="Setup-Check">
-      <Composition
-        id="StudioCheck-16x9"
-        component={StudioCheck}
-        durationInFrames={90}
-        fps={30}
-        {...FORMATS.landscape}
-      />
-      <Composition
-        id="StudioCheck-9x16"
-        component={StudioCheck}
-        durationInFrames={90}
-        fps={30}
-        {...FORMATS.vertical}
-      />
-      <Composition
-        id="StudioCheck-1x1"
-        component={StudioCheck}
-        durationInFrames={90}
-        fps={30}
-        {...FORMATS.square}
-      />
-    </Folder>
+    <>
+      <Folder name="Ads">
+        <Composition
+          id="Noir-Reel"
+          component={NoirAd}
+          durationInFrames={DURATION}
+          fps={FPS}
+          {...FORMATS.vertical}
+        />
+      </Folder>
+      <Folder name="Setup-Check">
+        <Composition
+          id="StudioCheck-16x9"
+          component={StudioCheck}
+          durationInFrames={90}
+          fps={30}
+          {...FORMATS.landscape}
+        />
+        <Composition
+          id="StudioCheck-9x16"
+          component={StudioCheck}
+          durationInFrames={90}
+          fps={30}
+          {...FORMATS.vertical}
+        />
+        <Composition
+          id="StudioCheck-1x1"
+          component={StudioCheck}
+          durationInFrames={90}
+          fps={30}
+          {...FORMATS.square}
+        />
+      </Folder>
+    </>
   );
 };
