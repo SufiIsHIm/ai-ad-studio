@@ -1,4 +1,5 @@
 import { Composition, Folder } from "remotion";
+import { DG_DURATION, DG_FPS, TheOneSpec } from "./dg-the-one/TheOneSpec";
 import { NoirAd } from "./noir/NoirAd";
 import { DURATION, FPS } from "./noir/shots";
 import { StudioCheck } from "./StudioCheck";
@@ -19,6 +20,13 @@ export const RemotionRoot: React.FC = () => {
           component={NoirAd}
           durationInFrames={DURATION}
           fps={FPS}
+          {...FORMATS.vertical}
+        />
+        <Composition
+          id="DG-TheOne-Spec"
+          component={TheOneSpec}
+          durationInFrames={DG_DURATION}
+          fps={DG_FPS}
           {...FORMATS.vertical}
         />
       </Folder>
