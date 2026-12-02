@@ -165,3 +165,24 @@ YOUR NAME
 ```
 Spec ad. Not affiliated with Dolce & Gabbana.
 ```
+
+---
+
+## Single-prompt version (one 8-second generation, saves credits)
+
+Mode: Ingredients to Video (select the 3 bottle photos), 9:16.
+
+```
+8-second luxury perfume commercial for Dolce & Gabbana The One, vertical 9:16, fast-paced editorial edit with hard cuts, photoreal, warm amber and gold colour palette. Use the reference bottle exactly: tall rectangular clear glass, amber-cognac juice darkening to a smoky black base, glossy black rectangular cap, silver neck.
+
+[00:00-00:01.5] A matte grey clay model of the bottle on a grey clay set. A vertical band of golden light sweeps left to right across it, and where the light passes the clay turns into the real glass bottle with glowing amber juice. Slow push-in.
+[00:01.5-00:03] Hard cut. Dark smoky room, the bottle hovers above a dark sandalwood slab, warm amber backlight through the juice. Camera swoops down to a dramatic low angle, then whip-pans right with motion blur.
+[00:03-00:04] Hard cut. Bright Italian afternoon sun, the bottle on warm travertine beside a halved blood orange and clary sage, sharp leaf shadows, foreground leaves drift past.
+[00:04-00:05] Hard cut. Tilted macro: the black cap lifts and spins off, the silver atomizer releases a fine mist glowing gold in backlight.
+[00:05-00:06.5] Hard cut. Warm cream background: two bottles tumble in from opposite corners with a spiral of orange peel and settle floating on a mirrored diagonal.
+[00:06.5-00:08] One bottle sweeps past the lens as a wipe, revealing the bottle standing on pale stone under a warm sunset sky as a ribbon of blood-orange peel spirals up around it. Final hero shot, gentle push-in.
+
+Audio: deep warm cinematic pulse, whooshes on each cut, a cap pop, spray hiss, a glassy shimmer on the final shot. No voiceover. No on-screen text, no subtitles, no extra logos.
+```
+
+Add the on-screen text afterwards (CapCut, Instagram editor, or send me the clip).
